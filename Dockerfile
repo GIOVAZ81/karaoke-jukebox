@@ -9,7 +9,7 @@ WORKDIR /app
 COPY package*.json ./
 
 # Installa dipendenze backend
-RUN npm install
+RUN npm install --ignore-scripts
 
 # Copia client
 COPY client ./client
