@@ -1,0 +1,144 @@
+.karaoke-display {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.karaoke-display.empty {
+  justify-content: center;
+}
+
+.empty-state {
+  text-align: center;
+}
+
+.empty-state .icon {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.empty-state h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  color: var(--text-muted);
+}
+
+.song-header {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.song-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ff006e, #8338ec);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.song-artist {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.lyrics-container {
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+  position: relative;
+}
+
+.lyrics-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lyric-line {
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+  line-height: 1.2;
+  color: var(--text-light);
+  max-width: 90%;
+  word-wrap: break-word;
+}
+
+.lyric-line.active {
+  font-size: 3.5rem;
+  color: #ff006e;
+  text-shadow: 0 0 20px rgba(255, 0, 110, 0.5), 0 0 40px rgba(131, 56, 236, 0.3);
+  transform: scale(1.1);
+}
+
+.lyric-line.past {
+  opacity: 0.4;
+  color: var(--text-muted);
+}
+
+.lyric-line.future {
+  opacity: 0.6;
+  color: var(--text-muted);
+}
+
+.progress-indicator {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.progress {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ff006e, #8338ec);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: block;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .song-title {
+    font-size: 1.8rem;
+  }
+
+  .song-artist {
+    font-size: 1rem;
+  }
+
+  .lyric-line {
+    font-size: 1.8rem;
+  }
+
+  .lyric-line.active {
+    font-size: 2.5rem;
+  }
+}

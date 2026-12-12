@@ -1,0 +1,175 @@
+.client-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0a0e27 0%, #16213e 100%);
+  padding-bottom: 100px;
+}
+
+.client-header {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.client-header h1 {
+  font-size: 1.3rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.header-left {
+  flex: 0 0 auto;
+}
+
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 0, 110, 0.1);
+  border: 1px solid rgba(255, 0, 110, 0.3);
+  border-radius: 30px;
+  padding: 0.4rem 1rem;
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.profile-btn:hover {
+  background: rgba(255, 0, 110, 0.2);
+  border-color: #ff006e;
+  transform: none;
+  box-shadow: none;
+}
+
+.profile-avatar {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.profile-nickname {
+  color: #ff006e;
+}
+
+.profile-edit {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.header-right {
+  flex: 0 0 auto;
+}
+
+.user-id {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-family: 'Courier New', monospace;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tab-btn {
+  padding: 1rem;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover {
+  color: var(--text-light);
+  transform: none;
+  box-shadow: none;
+}
+
+.tab-btn.active {
+  color: #ff006e;
+  border-bottom-color: #ff006e;
+}
+
+.tab-content {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  max-width: 100%;
+}
+
+.now-playing {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, rgba(255, 0, 110, 0.1), rgba(255, 0, 110, 0.05));
+  border-top: 2px solid rgba(255, 0, 110, 0.3);
+  padding: 1rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.now-playing-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.now-playing-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.now-playing-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ff006e;
+}
+
+.now-playing-artist {
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+  .client-app {
+    padding-bottom: 80px;
+  }
+
+  .client-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .client-header h1 {
+    text-align: center;
+  }
+
+  .tabs {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .tab-btn {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+}
