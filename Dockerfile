@@ -11,6 +11,9 @@ COPY package*.json ./
 # Installa dipendenze backend
 RUN npm install --ignore-scripts
 
+# Copia server
+COPY server.js ./
+
 # Copia client
 COPY client ./client
 
