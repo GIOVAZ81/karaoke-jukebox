@@ -12,6 +12,8 @@ COPY package*.json ./
 RUN npm install --ignore-scripts
 
 # Copia client
+COPY server.js ./
+
 COPY client ./client
 
 # Build client
