@@ -15,6 +15,8 @@ RUN npm install --ignore-scripts
 COPY server.js ./
 
 # Copia client
+COPY server.js ./
+
 COPY client ./client
 
 # Build client
